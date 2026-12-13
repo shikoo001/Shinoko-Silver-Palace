@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Замени ссылку на скриншот своего меню -->
-<img src="https://github.com/shikoo001/Shinoko-Hi3rd/blob/main/image.png" alt="Preview" />
+<img src="https://github.com/shikoo001/Shinoko-Silver-Palace/blob/main/image.png" alt="Preview" />
 
 <br/>
 
@@ -31,10 +31,22 @@
 <h1 align="center">Features</h1>
 
 ### Player
-
+* God Mode
+* Infinite Stamina
+* Infinite Ultimate
+* Instant Ultimate Charge
+* No Cooldown Skill
+* No Cooldown Ultimate
+* One Hit Kill
+* Damage Multiplier
+* MultiHit
 
 ### World
+* Custom Teleport
+* Kill Aura
+* No Clip
+* Global Speed
+* FOV Changer
 
-
-### Visuals
-
+## ESP
+* Filters(Monsters, NPC, Chest/Loot,Teleports, Other Actors)
